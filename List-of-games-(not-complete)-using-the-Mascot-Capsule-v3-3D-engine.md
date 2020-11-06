@@ -4,7 +4,6 @@
 | 3D Bomberman                 | Living Mobile                          | 1.1.0               |
 | 3D Solid Weapon              | LemonQuest                             | 1.0.0               |
 | 3D Solid Weapon 2            | LemonQuest                             | 1.0.1               |
-| 3D Worms Forts               | THQ Wireless                           | 1.0.30              |
 | 4x4 Extreme Rally 3D         | Gameleons                              | 1.0.2               |
 | 4x4 UltimatePower 3D         | Micazook                               | 1.0.3               |
 | Aero Mission 3D              | Marvelous Liveware Inc.                | 1.0                 |
