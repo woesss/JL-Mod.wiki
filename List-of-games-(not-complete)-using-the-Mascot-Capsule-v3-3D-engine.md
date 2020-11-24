@@ -47,6 +47,7 @@
 | Motoraver                    | FishLabs                               | 2.1                 |
 | Need for Speed Hot Pursuit   | Electronic Arts Inc.                   | 4.1.88              |
 | Need for Speed ProStreet     | Electronic Arts Inc.                   | 7.2.30, 7.4.44      |
+| Need for Speed: Undercover   | Electronic Arts Inc.                   | 7.2.44              |
 | PAC-MAN Kart Rally 3D        | NBGI.                                  | 1.0.1               |
 | Penalty Cup                  | FishLabs                               | 1.6.2               |
 | Planet Riders                | Fishlabs                               | 1.4.7               |
