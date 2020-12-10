@@ -61,7 +61,7 @@
 | RobotAlliance                | www.fishlabs.net                       | 2.0                 |
 | Rock Bobblehead              | Sony Ericsson Mobile Communications AB | 1.0.6               |
 | RollerBot                    | Bit-7 Software Technology Limited      | 1.1.0               |
-| Rush - Street Boss           | Qplaze                                 | 1.0                 |
+| R.U.S.H                      | Qplaze                                 | 1.0                 |
 | Scratch City Pool            | MformaGroup,Inc.-Sense                 | 0.3.6               |
 | Speed Spirit                 | THQ Wireless                           | 1.6.1               |
 | SpeedChaser3D                | www.elkware.com                        | 1.1.1               |
