@@ -17,8 +17,10 @@
 | BurningTires3D               | I-play                                 | 1.3.7               |
 | Cloud Commander              | THQ Wireless                           | 2.4.1               |
 | Crash Car Mania              | Electronic Arts                        | 1.4.8               |
+| DAKAR Rally 2009             | Electronic Arts                        | 1.1.3 (for SE)      |
+| DAKAR Rally 2010             | Electronic Arts                        | 0.1.8 (for SE)      |
 | Darts                        | Sony Ericsson                          | 0.0.3               |
-| Deep 3D                      | www.fishlabs.net                       | 1.0.3               |
+| Deep 3D                      | www.fishlabs.net                       | 1.0.3 (for SE)      |
 | Deep Abyss                   | Sony Ericsson                          | 1.0                 |
 | Devil May Cry                | Player X                               | 1.0.1               |
 | DragRace3D                   | SeUS-Sense                             | 1.0.0               |
