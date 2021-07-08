@@ -18,7 +18,7 @@
 | 3D Solid Weapon                | LemonQuest                                             | 1.0.0                |
 | 3D Solid Weapon 2              | LemonQuest                                             | 1.0.1                |
 | 3D Super Ball                  | Indiagames Ltd. / Studio 3Dev.                         | 1.3.1                |
-| 4 Wheel Xtreme 3D              | I-play / Xendex Entertinment                           | 0.5.1                |
+| 4 Wheel Xtreme 3D              | I-play / Xendex Entertainment                           | 0.5.1                |
 | 4x4 Extreme Rally 3D           | Gamelions                                              | 1.0.2                |
 | 4x4 UltimatePower 3D           | Micazook                                               | 1.0.3                |
 | Aero Mission 3D                | Marvelous Liveware Inc.                                | 1.0                  |
