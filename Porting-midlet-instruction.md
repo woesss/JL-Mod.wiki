@@ -1,4 +1,4 @@
-JiEN:
+EN:
 
 Familiarity with the development and assembly of applications for Android is assumed (read separately if you are not familiar).
 The project contains a demo MIDlet - you can see where everything is, build and run it.
